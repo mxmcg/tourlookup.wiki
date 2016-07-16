@@ -1,6 +1,6 @@
 Welcome to the soundtrails wiki!
 
-Goals Before Launch
+Goals Before Launch  
 1. Modal redesign, make sure you can click input field.  
 2. Adjust error message to add semicolon  
 3. Make mobile experience same as desktop  
