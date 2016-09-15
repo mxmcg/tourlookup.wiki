@@ -9,7 +9,7 @@ Goals Before Launch
 
 9/13
 
-Dave:
+Dave:  
 1. Rename to tourlookup.  
 2. Make the globe bigger so you see it behind card.  
 3. Search should always on the map.  
