@@ -10,15 +10,16 @@ Goals Before Launch
 9/13
 
 Dave:
-1. Rename to tourlookup.
-2. Make the globe bigger so you see it behind card.
-3. Search should always on the map. 
-4. List of suggestions as you search.
-5. Needs a signup to notify user when of tour dates near them.
-6. Facebook share button.
-7. Bouncing pin should already be open.
-8. Hot spot for tapping out of infowindow .
-9. Showing past tours / dates . 
-10. Have a footer / header to own space and build brand / investors . 
+1. Rename to tourlookup.  
+2. Make the globe bigger so you see it behind card.  
+3. Search should always on the map.  
+4. List of suggestions as you search.  
+5. Needs a signup to notify user when  of tour dates near them.
+6. Facebook share button.  
+7. Bouncing pin should already be open.  
+8. Hot spot for tapping out of infowindow.  
+9. Showing past tours / dates.  
+10. Have a footer / header to own space and build brand / investors.  
+
 
 
