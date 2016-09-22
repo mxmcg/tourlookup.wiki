@@ -14,8 +14,8 @@ Dave:
 2. Make the globe bigger so you see it behind card.  
 3. Search should always on the map.  
 4. List of suggestions as you search.  
-5. Needs a signup to notify user when  of tour dates near them.
-6. Facebook share button. DONE  
+5. Needs a signup to notify user when  of tour dates near them.  
+6. Facebook share button. DONE    
 7. Bouncing pin should already be open.  
 8. Hot spot for tapping out of infowindow.  DONE  
 9. Showing past tours / dates.  
